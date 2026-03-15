@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Sistema Bancario</title>
+
+<link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+<header>
+<h1>Sistema de Cuentas Bancarias</h1>
+</header>
+
+<div class="contenedor">
+
+
+<section class="panel">
+
+<h2>Crear Cuenta</h2>
+
+<input type="text" id="nombre" placeholder="Nombre del cliente">
+
+<input type="number" id="saldoInicial" placeholder="Saldo inicial">
+
+<button id="btnCrear">Crear Cuenta</button>
+
+</section>
+
+
+
+<section class="panel">
+
+<h2>Operaciones</h2>
+
+<select id="cuentas"></select>
+
+<input type="number" id="monto" placeholder="Monto">
+
+<button id="btnDepositar">Depositar</button>
+
+<button id="btnRetirar">Retirar</button>
+
+<button id="btnSaldo">Ver saldo</button>
+
+</section>
+
+
+
+<section class="panel">
+
+<h2>Cuentas Registradas</h2>
+
+<table>
+
+<thead>
+
+<tr>
+<th>Cliente</th>
+<th>Saldo</th>
+</tr>
+
+</thead>
+
+<tbody id="tablaCuentas"></tbody>
+
+</table>
+
+</section>
+
+</div>
+
+
+
+<div class="navegacion">
+<a href="/javascrip2/2/index.html" class="btn-siguiente">Siguiente ejercicio →</a>
+</div>
+
+<script src="app.js"></script>
+
+</body>
+</html>

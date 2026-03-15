@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Sistema de Estudiantes</title>
+
+<link rel="stylesheet" href="/javascrip2/3/style.css">
+
+</head>
+
+<body>
+
+<header>
+<h1>Registro de Estudiantes</h1>
+</header>
+
+<div class="contenedor">
+
+
+<section class="panel">
+
+<h2>Registrar Estudiante</h2>
+
+<input type="text" id="nombre" placeholder="Nombre del estudiante">
+
+<input type="text" id="programa" placeholder="Programa de formación">
+
+<input type="number" id="nota" placeholder="Nota final (0 - 5)">
+
+<button id="btnRegistrar">Registrar Estudiante</button>
+
+</section>
+
+
+<!-- lista de los estudiantes -->
+
+<section class="panel">
+
+<h2>Lista de Estudiantes</h2>
+
+<table>
+
+<thead>
+
+<tr>
+<th>Nombre</th>
+<th>Programa</th>
+<th>Nota</th>
+<th>Resultado</th>
+</tr>
+
+</thead>
+
+<tbody id="tablaEstudiantes"></tbody>
+
+</table>
+
+</section>
+
+</div>
+
+<div class="navegacion">
+<a href="/javascrip2/4/index.html" class="btn-siguiente">Siguiente ejercicio →</a>
+</div>
+
+
+<script src="/javascrip2/3/estudiantes.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Sistema de Biblioteca</title>
+
+<link rel="stylesheet" href="/javascrip2/6/estilos.css">
+
+</head>
+
+<body>
+
+<header>
+<h1>Sistema de Biblioteca</h1>
+<p>Control de préstamo de libros</p>
+</header>
+
+<div class="contenedor">
+
+<!-- registrar librop  -->
+
+<section class="panel">
+
+<h2>Registrar Libro</h2>
+
+<input type="text" id="titulo" placeholder="Título del libro">
+
+<input type="text" id="autor" placeholder="Autor">
+
+<button onclick="agregarLibro()">Agregar Libro</button>
+
+</section>
+
+<section class="panel">
+
+<h2>Libros registrados</h2>
+
+<table>
+
+<thead>
+<tr>
+<th>Título</th>
+<th>Autor</th>
+<th>Estado</th>
+<th>Acción</th>
+</tr>
+</thead>
+
+<tbody id="tablaLibros"></tbody>
+
+</table>
+
+</section>
+
+</div>
+
+<script src="/javascrip2/6/prestamosLibreria.js"></script>
+
+</body>
+</html>

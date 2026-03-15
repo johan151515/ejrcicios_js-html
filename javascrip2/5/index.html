@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Control de Vehículos</title>
+
+<link rel="stylesheet" href="/javascrip2/5/estilos.css">
+
+</head>
+
+<body>
+
+<header>
+<h1>Sistema de Control de Vehículos</h1>
+<p>Monitoreo de velocidad de la flota</p>
+</header>
+
+<div class="contenedor">
+
+
+<section class="panel">
+
+<h2>Registrar Vehículo</h2>
+
+<input type="text" id="nombreVehiculo" placeholder="Nombre del vehículo">
+
+<button onclick="crearVehiculo()">Agregar Vehículo</button>
+
+</section>
+
+
+
+<section class="panel">
+
+<h2>Vehículos registrados</h2>
+
+<table>
+
+<thead>
+
+<tr>
+<th>Vehículo</th>
+<th>Velocidad</th>
+<th>Estado</th>
+<th>Acelerar</th>
+<th>Frenar</th>
+</tr>
+
+</thead>
+
+<tbody id="tablaVehiculos"></tbody>
+
+</table>
+
+</section>
+
+</div>
+
+<div class="navegacion">
+<a href="/javascrip2/6/index.html" class="btn-siguiente">Siguiente ejercicio →</a>
+</div>
+
+
+<script src="/javascrip2/5/estadoVehiculo.js"></script>
+
+</body>
+</html>
